@@ -203,6 +203,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sotn.png"
   },
+  "Star Wars Rogue Squadron": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rogue.png"
+  },
   "Soul Calibur 2": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soulc.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soulc.png"
