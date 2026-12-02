@@ -5,6 +5,18 @@
       "es": "Esto solo contiene la actualización de GTA V para Nintendo Switch. Si deseas el juego completo, lo encontrarás en mi canal de YouTube; pesa 50 GB."
     }
   },
+  "TLOZ: Majoras Mask (3DS)": {
+    "author": "Gustavo Henrique Rocha - TriAevum contributors",
+    "description": {
+      "es": "Para abrir el menú de configuraciones pulsa el botón L3 y R3 al mismo tiempo. El juego requiere OVERCLOCK pero si quieres mejorar el rendimiento, configura la calidad de video a tu gusto en el menú de configuraciones ya mencionado."
+    }
+  },
+  "Mortal Kombat 9 Komplete Edition": {
+    "author": "Thorhx",
+    "description": {
+      "es": "Al jugar empezarán a cargar las texturas y puede que desaparezcan los personajes, el escenario y el HUD por momentos, esto es en cada escenario y se guardará para que la siguiente ves que juegues carguen las texturas más rápido, recomiendo activar OVERCLOCK para una mejor experiencia."
+    }
+  },
   "Sonic Jump": {
     "author": "ChanseyIsTheBest",
     "description": {
