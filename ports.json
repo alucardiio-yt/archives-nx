@@ -163,6 +163,10 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/street2.png"
   },
+  "TLOZ: Majoras Mask (3DS)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mask.png"
+  },
   "TLOZ: Ocarina of Time (3DS)": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zoot.png"
@@ -478,6 +482,14 @@
   "Sonic The Hedgehog (PARTE 2)": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png"
+  },
+  "Mortal Kombat 9 Komplete Edition (PARTE 1)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png"
+  },
+  "Mortal Kombat 9 Komplete Edition (PARTE 2)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png"
   },
   "Mass Effect (PARTE 1)": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
