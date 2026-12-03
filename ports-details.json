@@ -5,6 +5,12 @@
       "es": "Esto solo contiene la actualización de GTA V para Nintendo Switch. Si deseas el juego completo, lo encontrarás en mi canal de YouTube; pesa 50 GB."
     }
   },
+  "Pokemon Full Dex (GBA, NDS)": {
+    "author": "Fulldex",
+    "description": {
+      "es": "12 juegos de Pokémon español: Pokémon Rubí, Zafiro, Esmeralda, Rojo Fuego, Verde Hoja, Platino, Oro HeartGold, Plata SoulSilver, Blanca, Negra, Blanca 2 y Negra 2. Utiliza la cruceta para seleccionar un juego, A para iniciar o acceder al menú. Pulsa + para abrir el menú de pausa y pulsa QUIT para guardar la partida o regresar al menú. En Dock usa el joystick derecho para mover el cursor y ZL para simular un toque."
+    }
+  },
   "Pokemon X": {
     "author": "Fulldex",
     "description": {
