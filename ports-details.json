@@ -5,6 +5,12 @@
       "es": "Esto solo contiene la actualización de GTA V para Nintendo Switch. Si deseas el juego completo, lo encontrarás en mi canal de YouTube; pesa 50 GB."
     }
   },
+  "Super Smash Bros Melee": {
+    "author": "Kawaiibunga",
+    "description": {
+      "es": "Requiere OVERCLOCK ligero para mejorar la experiencia. La mecánica de juego es la misma que en el original: se trata de un platform fighter donde el objetivo no es agotar la vida del rival sino acumularle daño (medido en porcentaje) para que, al recibir un golpe, sea lanzado fuera de los límites de la escena, perdiendo una stock (vida); cuanto mayor sea el porcentaje de daño, más lejos se lanza al personaje."
+    }
+  },
   "Dead Space Sabotage": {
     "author": "Hazevauks",
     "description": {
