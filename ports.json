@@ -432,11 +432,11 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png"
   },
   "Dead Space Sabotage": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sabotage.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sabotage.png"
   },
   "Ducktales Remastered": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ducktales.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png"
   },
   "Celeste 64": {
@@ -444,7 +444,7 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png"
   },
   "Donkey Kong 64": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/kong64.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kong64.png"
   },
   "Dr. Mario Mania": {
@@ -452,7 +452,7 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/drm.png"
   },
   "Dan The Man": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/danman.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/danman.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/danman.png"
   },
   "Final Fantasy III: 3D Remake": {
@@ -488,11 +488,11 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4tay.png"
   },
   "Battleblock Theater": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/battlep.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battlep.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/battlep.png"
   },
   "Asphalt Airborne 8": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/airbone.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/airbone.png"
   },
   "Angry Birds 1": {
@@ -508,11 +508,11 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang2.png"
   },
   "Angry Birds Space": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abs.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abs.png"
   },
   "Angry Birds Star Wars 2": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/absw.zip",
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/absw.png"
   },
   "Castle of Illusion": {
