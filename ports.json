@@ -343,6 +343,10 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smash.png"
   },
+  "Super Smash Bros Melee": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/melee.png"
+  },
   "FlatOut 2": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png"
