@@ -419,6 +419,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/drm.png"
   },
+  "Dan The Man": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/danman.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/danman.png"
+  },
   "Final Fantasy III: 3D Remake": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff3d.png"
