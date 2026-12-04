@@ -423,6 +423,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png"
   },
+  "Donkey Kong 64": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/kong64.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kong64.png"
+  },
   "Dr. Mario Mania": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/drm.png"
