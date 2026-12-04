@@ -419,6 +419,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sabotage.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sabotage.png"
   },
+  "Ducktales Remastered": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ducktales.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png"
+  },
   "Celeste 64": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png"
