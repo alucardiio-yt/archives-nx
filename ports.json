@@ -451,6 +451,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang2.png"
   },
+  "Angry Birds Space": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abs.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abs.png"
+  },
   "Castle of Illusion": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coi.png"
