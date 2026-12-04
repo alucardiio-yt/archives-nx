@@ -383,6 +383,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtalcs.png"
   },
+  "Animal Crossing (Gamecube)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/animalgc.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animalgc.png"
+  },
   "Animal Crossing: Pocket Camp": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/acpc.png"
