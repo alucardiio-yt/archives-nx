@@ -455,6 +455,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abs.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abs.png"
   },
+  "Angry Birds Star Wars 2": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/absw.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/absw.png"
+  },
   "Castle of Illusion": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coi.png"
