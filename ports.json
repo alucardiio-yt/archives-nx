@@ -43,6 +43,10 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png"
   },
+  "StarCraft 64": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/craft64.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/craft64.png"
+  },
   "Mortal Kombat: Shaolin Monks": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mksh.png"
