@@ -443,6 +443,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4tay.png"
   },
+  "Battleblock Theater": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/battlep.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/battlep.png"
+  },
   "Asphalt Airborne 8": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/airbone.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/airbone.png"
