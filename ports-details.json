@@ -5,6 +5,12 @@
       "es": "Esto solo contiene la actualización de GTA V para Nintendo Switch. Si deseas el juego completo, lo encontrarás en mi canal de YouTube; pesa 50 GB."
     }
   },
+  "Switch Hero": {
+    "author": "R-drg",
+    "description": {
+      "es": "Soporta Joycons, Pro controller, guitarras de Wii, etc. Incluye multijugador local de 4 jugadores y también cuenta con descarga directa de canciones dentro de la app, también es compatible con canciones de Clone Hero si lo tienes ya instalado en tu PC. No requiere OVERCLOCK."
+    }
+  },
   "Stupid Zombie": {
     "author": "Terremotixx",
     "description": {
