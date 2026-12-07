@@ -5,6 +5,12 @@
       "es": "Esto solo contiene la actualización de GTA V para Nintendo Switch. Si deseas el juego completo, lo encontrarás en mi canal de YouTube; pesa 50 GB."
     }
   },
+  "Pokemon Y": {
+    "author": "MamesJ",
+    "description": {
+      "es": "(Actualización v0.1.0 05-12-26). Corrige el problema al crear su respectivo Forwarder desde AIO MOD. Para abrir el menú de configuración, pulsa el botón - y el botón + de tus Joycons al mismo tiempo. Si el juego tiene bajones de rendimiento, configurarlo a 720P y 30FPS en el menú de configuraciones ya mencionado."
+    }
+  },
   "Pokemon Alpha Sapphire": {
     "author": "MamesJ",
     "description": {
