@@ -8,7 +8,7 @@
   "Grand Theft Auto V": {
     "author": "",
     "description": {
-      "es": "Puedes ajustar los gráficos en las configuraciones del propio juego para una experiencia más fluida, recomiendo activar OVERCLOCK para 30FPS estables. Esta es la versión de XBOX 360. Para cambiar la asignación de botones, busca en la carpeta de gtav-nx ubicada en switch, un Archivo llamado .toml, dentro esta una linea llamada input_xobx_layout = false, donde dice false debes ponerla en true y listo"
+      "es": "Puedes ajustar los gráficos en las configuraciones del propio juego para una experiencia más fluida, recomiendo activar OVERCLOCK para 30FPS estables. Esta es la versión de XBOX 360. Para cambiar la asignación de botones, busca en la carpeta de gtav-nx ubicada en switch, un Archivo llamado .toml, dentro esta una linea llamada input_xbxx_layout = false, donde dice false debes ponerla en true y listo"
     }
   },
   "God of War 3": {
