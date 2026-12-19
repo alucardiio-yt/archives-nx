@@ -10,7 +10,6 @@ La columna Zeta conserva la atribución de la ficha de origen. La columna NRO re
 |---|---|---|---|---|---|
 | Adventures of Mana | NaGaa | Naga | [Sungsam-2370/Alpha](https://github.com/Sungsam-2370/Alpha/releases/tag/Nuevo) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-aom.zip) | NRO |
 | Angry Birds Reloaded | aks796 | aks796, Rovio Entertainment | [Sungsam-2370/HbScene2](https://github.com/Sungsam-2370/HbScene2/releases/tag/tests) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-abr.zip) | NRO |
-| Castlevania ReVamped | Lv.4 Games | Lv.4 Games | [Sungsam-2370/HbScene2](https://github.com/Sungsam-2370/HbScene2/releases/tag/tests) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cvr.zip) | NRO |
 | Chaos Rings III | NaGaa | Naga | [tortugasdoradas-arch/Repo_2](https://github.com/tortugasdoradas-arch/Repo_2/releases/tag/Primer) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cr3-p1.zip), [ZIP 2](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cr3-p2.zip) | NRO |
 | El profesor Layton y la villa misteriosa | NaGaa | Naga - Switch Scene | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-plcv.zip) | NRO |
 | Kingdom Hearts Union X Dark Road | NaGaa | Naga | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-khux-p1.zip), [ZIP 2](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-khux-p2.zip) | NRO |
@@ -48,24 +47,25 @@ La columna Zeta conserva la atribución de la ficha de origen. La columna NRO re
 | Valkyrie Profile Lenneth | Delson | Delson | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-vpl.zip) | NRO |
 | Ys Chronicles I | DI4VOLO-dev | DI4VOLO | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-ys1.zip) | NRO |
 
-## Paquetes de instalación manual
+## Otros créditos
 
 | Juego | Zeta | NRO | Origen | Copia en GitHub | Formato o requisito |
 |---|---|---|---|---|---|
-| Another Metroid 2 Remake | DoctorM64 | — | [Sungsam-2370/Gamma](https://github.com/Sungsam-2370/Gamma/releases/tag/lanzamiento) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-am2r.zip) | Instalación manual de NSP. |
-| Banjo-Kazooie N64 | Angel - Rene - Luis | — | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-bk64.zip) | Instalación manual de NSP. |
-| Half-Life 2: Episode One | NaGaa | — | [Sungsam-2370/Alpha](https://github.com/Sungsam-2370/Alpha/releases/tag/Nuevo) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-hl2e1.zip) | Complemento. Requiere Half-Life 2. |
-| Half-Life 2: Episode Two | NaGaa | — | [Sungsam-2370/Alpha](https://github.com/Sungsam-2370/Alpha/releases/tag/Nuevo) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-hl2e2-p1.zip), [ZIP 2](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-hl2e2-p2.zip) | Complemento. Requiere Half-Life 2 y el episodio 1. |
-| Mario Party 1 | Angel - Rene - Luis | — | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mp64-1.zip) | Instalación manual de NSP. |
-| Mario Party 2 | Angel - Rene - Luis | — | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mp64-2.zip) | Instalación manual de NSP. |
-| Mario Party 3 | Angel - Rene - Luis | — | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mp64-3.zip) | Instalación manual de NSP. |
-| Mega Man W | Team W - JDE | — | [Sungsam-2370/HbScene2](https://github.com/Sungsam-2370/HbScene2/releases/tag/tests) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mmw.zip) | Instalación manual de NSP. |
-| Megaman X8 Demake | Alison da Paz | — | [Sungsam-2370/Gamma](https://github.com/Sungsam-2370/Gamma/releases/tag/lanzamiento) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mmx8d.zip) | Instalación manual de NSP. |
-| Star Fox 64 | Angel - Rene - Luis | — | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-sf64.zip) | Instalación manual de NSP. |
-| TLoZ: ALTTP - Switch Scene | Snesrev | — | [Sungsam-2370/Programa](https://github.com/Sungsam-2370/Programa/releases/tag/Pruebas) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-z3scene.zip) | Instalación manual de NSP. Incluye archivos de Atmosphère. |
-| TLoZ: Dungeons of Infinity | Justin Bohemian - Hippy Dave | — | [Sungsam-2370/Programa](https://github.com/Sungsam-2370/Programa/releases/tag/Pruebas) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-zdoi.zip) | Instalación manual de NSP. |
-| Undertale Red Yellow | ZenderTroop - Imojoughan Brahim - JGBH | — | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-utry.zip) | Instalación manual de NSP. |
-| Undertale Yellow | TeamUTY - Imojoughan Brahim | — | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-uty.zip) | Instalación manual de NSZ. |
-| Undertale Yellow: Shades of Justice | ZenderTroop - Imojoughan Brahim - JGBH | — | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-utysoj.zip) | Instalación manual de NSP. |
-| Where's My Water? 2 | ChanseyIsTheBest | — | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | [ZIP 1](https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-wmw2.zip) | Manual. Su NRO sustituye al de Where’s My Water si se usa la misma carpeta. |
+| Castlevania ReVamped | Lv.4 Games | Lv.4 Games | [Sungsam-2370/HbScene2](https://github.com/Sungsam-2370/HbScene2/releases/tag/tests) | — | Fuera del catálogo |
+| Another Metroid 2 Remake | DoctorM64 | — | [Sungsam-2370/Gamma](https://github.com/Sungsam-2370/Gamma/releases/tag/lanzamiento) | — | Fuera del catálogo |
+| Banjo-Kazooie N64 | Angel - Rene - Luis | — | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | — | Fuera del catálogo |
+| Half-Life 2: Episode One | NaGaa | — | [Sungsam-2370/Alpha](https://github.com/Sungsam-2370/Alpha/releases/tag/Nuevo) | — | Fuera del catálogo |
+| Half-Life 2: Episode Two | NaGaa | — | [Sungsam-2370/Alpha](https://github.com/Sungsam-2370/Alpha/releases/tag/Nuevo) | — | Fuera del catálogo |
+| Mario Party 1 | Angel - Rene - Luis | — | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | — | Fuera del catálogo |
+| Mario Party 2 | Angel - Rene - Luis | — | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | — | Fuera del catálogo |
+| Mario Party 3 | Angel - Rene - Luis | — | [tortugasdoradas-arch/Repo](https://github.com/tortugasdoradas-arch/Repo/releases/tag/Prueba) | — | Fuera del catálogo |
+| Mega Man W | Team W - JDE | — | [Sungsam-2370/HbScene2](https://github.com/Sungsam-2370/HbScene2/releases/tag/tests) | — | Fuera del catálogo |
+| Megaman X8 Demake | Alison da Paz | — | [Sungsam-2370/Gamma](https://github.com/Sungsam-2370/Gamma/releases/tag/lanzamiento) | — | Fuera del catálogo |
+| Star Fox 64 | Angel - Rene - Luis | — | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | — | Fuera del catálogo |
+| TLoZ: ALTTP - Switch Scene | Snesrev | — | [Sungsam-2370/Programa](https://github.com/Sungsam-2370/Programa/releases/tag/Pruebas) | — | Fuera del catálogo |
+| TLoZ: Dungeons of Infinity | Justin Bohemian - Hippy Dave | — | [Sungsam-2370/Programa](https://github.com/Sungsam-2370/Programa/releases/tag/Pruebas) | — | Fuera del catálogo |
+| Undertale Red Yellow | ZenderTroop - Imojoughan Brahim - JGBH | — | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | — | Fuera del catálogo |
+| Undertale Yellow | TeamUTY - Imojoughan Brahim | — | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | — | Fuera del catálogo |
+| Undertale Yellow: Shades of Justice | ZenderTroop - Imojoughan Brahim - JGBH | — | [tortugasdoradas-arch/Beta](https://github.com/tortugasdoradas-arch/Beta/releases/tag/Archivos) | — | Fuera del catálogo |
+| Where's My Water? 2 | ChanseyIsTheBest | — | [Sungsam-2370/Delta](https://github.com/Sungsam-2370/Delta/releases/tag/Delta) | — | Fuera del catálogo |
 
