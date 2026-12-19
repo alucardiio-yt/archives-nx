@@ -1,4 +1,130 @@
 {
+  "Adventures of Mana": {
+    "author": "NaGaa",
+    "description": {
+      "es": "Escapa de la arena de Glaive y protege el Árbol de Mana. Explora bosques y mazmorras, cambia de arma para abrir nuevos caminos y usa la magia para enfrentarte a los guardianes de esta aventura de acción y rol. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Castlevania ReVamped": {
+    "author": "Lv.4 Games",
+    "description": {
+      "es": "Vuelve al castillo de Drácula con Simon Belmont en esta reinterpretación de la aventura clásica. Combina el látigo con armas secundarias, descubre rutas ocultas y consigue habilidades para regresar a zonas antes inaccesibles. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Layton Brothers Mystery Room": {
+    "author": "NaGaa",
+    "description": {
+      "es": "Investiga escenas del crimen con Alfendi Layton y Lucy Baker. Examina objetos, compara testimonios y encuentra las contradicciones que te permitirán reconstruir cada caso. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Mari0 Portal": {
+    "author": "MauriceGuegan, Delson",
+    "description": {
+      "es": "Combina los saltos de Mario con una pistola de portales. Apunta con el stick derecho y usa ZL y ZR para conectar dos superficies, conservar el impulso y encontrar nuevas formas de superar los niveles. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Mega Man X Regenesis": {
+    "author": "StevensND",
+    "description": {
+      "es": "Recorre escenarios de acción y plataformas al estilo de Mega Man X. Alterna disparos cargados, saltos de pared y desplazamientos rápidos para vencer a los jefes y superar cada zona. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Nazi Zombies Portable": {
+    "author": "NZ:P Team",
+    "description": {
+      "es": "Resiste oleadas de zombis, repara barricadas y usa los puntos para comprar armas y abrir nuevas zonas. Decide cuándo defender tu posición y cuándo escapar antes de que te rodeen. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Perfect Dark": {
+    "author": "fgsfds, Luigi",
+    "description": {
+      "es": "Infiltra a Joanna Dark en instalaciones de alta seguridad. Aprovecha los dispositivos de espionaje, explora rutas alternativas y cumple los objetivos de cada misión en este juego de disparos en primera persona. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Plants vs. Zombies Touch": {
+    "author": "aks796, ZombieYetis",
+    "description": {
+      "es": "Defiende tu casa de los zombis con controles táctiles. Coloca girasoles, reúne energía y combina plantas ofensivas y defensivas para detener a los enemigos antes de que crucen el jardín. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "PokeDoku": {
+    "author": "Doku Games - Manel S - Terremotixx",
+    "description": {
+      "es": "Completa la cuadrícula con Pokémon que cumplan a la vez los requisitos de su fila y su columna. Combina tus conocimientos de tipos, generaciones y evoluciones sin repetir criaturas. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Pokémon Gen 1 Recomp": {
+    "author": "bryanthaboi, andrewqsantos, LOVE team",
+    "description": {
+      "es": "Regresa a Kanto para capturar y entrenar Pokémon. Reúne las medallas de gimnasio, desafía al Alto Mando y descubre los cambios visuales de esta versión de la primera generación. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Pokémon Reloaded": {
+    "author": "PokeNX Project",
+    "description": {
+      "es": "Explora la región de Star y controla directamente a tus Pokémon en combates en tiempo real. Muévete, esquiva y apunta tus ataques. La extracción puede tardar por la gran cantidad de archivos pequeños. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Quake - Quakespasm": {
+    "author": "Thorhax",
+    "description": {
+      "es": "Cruza portales hacia fortalezas y laberintos infestados de monstruos. Busca llaves, descubre secretos y combina armas en este clásico de acción en primera persona adaptado con Quakespasm. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Quake II": {
+    "author": "Thorhax",
+    "description": {
+      "es": "Infiltra las instalaciones de los Strogg tras un aterrizaje forzoso. Explora zonas interconectadas, destruye las defensas enemigas y reúne el arsenal necesario para completar tu misión. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Star Fox Enhanced": {
+    "author": "Star Fox Enhanced team",
+    "description": {
+      "es": "Pilota un Arwing junto al equipo Star Fox. Derriba naves, esquiva obstáculos y protege a tus compañeros en esta versión mejorada de la aventura original de Super Nintendo. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Stick With It": {
+    "author": "Sam Hogan and Souldbminer",
+    "description": {
+      "es": "Controla una pequeña criatura que se adhiere a las superficies. Calcula la dirección de cada salto y avanza entre plataformas móviles y obstáculos que pueden hacerte perder todo el progreso de la subida. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Streets of Rage X": {
+    "author": "Delson",
+    "description": {
+      "es": "Lucha contra pandillas en las calles de la ciudad. Elige a tu personaje, encadena ataques y aprovecha los agarres y movimientos especiales en esta reinterpretación de la saga. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "The Legend of Zelda: A Link to the Past - ALEKS": {
+    "author": "ALEKS (Alexgg1014), snesrev/zelda3",
+    "description": {
+      "es": "Rescata a Zelda y viaja entre los mundos de la luz y la oscuridad. Busca herramientas y explora las mazmorras de Hyrule en la edición de ALEKS basada en el trabajo de snesrev. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "The Legend of Zelda: Oni Link Begins": {
+    "author": "Vincent Jouillat, Worthis",
+    "description": {
+      "es": "Una maldición transforma a Link en Oni Link. Explora mazmorras, encuentra objetos y resuelve acertijos para recuperar el control en esta aventura creada por Vincent Jouillat. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "The Legend of Zelda: Return of the Hylian": {
+    "author": "Vincent Jouillat, Worthis",
+    "description": {
+      "es": "Acompaña a Link en una nueva aventura por Hyrule. Explora pueblos y mazmorras, encuentra herramientas y derrota a los enemigos que custodian los secretos del reino. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "The Legend of Zelda: The Minish Cap": {
+    "author": "Alexgg1014",
+    "description": {
+      "es": "Encoge a Link con la ayuda de Ezero y explora Hyrule desde la perspectiva de los minish. Encuentra los cuatro elementos, resuelve acertijos y restaura la espada para enfrentarte a Vaati. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
+  "Ys Chronicles I": {
+    "author": "DI4VOLO-dev",
+    "description": {
+      "es": "Acompaña a Adol en su viaje por Esteria. Busca los libros de Ys, explora minas y torres y aprende a atacar a los enemigos desde un ángulo favorable para evitar recibir daño. Fuente del paquete: Zeta (Sungsam-2370)."
+    }
+  },
   "Killer Bean Unleashed": {
     "author": "ChanseyIsTheBest",
     "description": {
