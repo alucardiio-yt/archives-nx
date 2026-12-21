@@ -68,7 +68,7 @@
   "Angry Birds Reloaded": {
     "author": "aks796, Rovio Entertainment",
     "description": {
-      "es": "Recupera los huevos robados usando la resortera. Calcula la trayectoria y activa el poder de cada ave en pleno vuelo para derribar estructuras y vencer a los cerdos con el menor número de lanzamientos."
+      "es": "(Actualización v1.0.0 21-12-26) Se corrigió el problema que dejaba el icono del acceso directo cargando en el menú HOME."
     }
   },
   "Chaos Rings III": {
@@ -170,7 +170,7 @@
   "Nazi Zombies Portable": {
     "author": "NZ:P Team",
     "description": {
-      "es": "Resiste oleadas de zombis, repara barricadas y usa los puntos para comprar armas y abrir nuevas zonas. Decide cuándo defender tu posición y cuándo escapar antes de que te rodeen."
+      "es": "(Actualización v2.0.0 21-12-26) Se corrigió el problema que dejaba el icono del acceso directo cargando en el menú HOME."
     }
   },
   "Perfect Dark": {
@@ -224,7 +224,7 @@
   "Stick With It": {
     "author": "Sam Hogan and Souldbminer",
     "description": {
-      "es": "Controla una pequeña criatura que se adhiere a las superficies. Calcula la dirección de cada salto y avanza entre plataformas móviles y obstáculos que pueden hacerte perder todo el progreso de la subida."
+      "es": "(Actualización v0.5.1 21-12-26) Se corrigió el problema que dejaba el icono del acceso directo cargando en el menú HOME."
     }
   },
   "Streets of Rage X": {
