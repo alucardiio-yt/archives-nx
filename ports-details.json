@@ -1,4 +1,10 @@
 {
+  "Driver: San Francisco": {
+    "author": "ChanseyIsTheBest",
+    "description": {
+      "es": "En Driver: San Francisco, el jugador puede cambiar de vehículo para continuar las misiones, recargando el medidor de cambio con acciones como diapositivas o saltos en tráfico. El cambio es una característica inspirada en Google Earth, permitiendo explorar la ciudad y avanzar en los objetivos. Con el cambio, se pueden iniciar misiones en coches más lejanos o en distintas partes de la ciudad."
+    }
+  },
   "Metal Gear Solid V: The Phantom Pain": {
     "author": "Davidwstt",
     "description": {
