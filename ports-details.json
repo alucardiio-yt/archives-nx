@@ -1,4 +1,10 @@
 {
+  "Golden Sun": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Después del asalto al Templo Sonne, Hans y Garet deben impedir que se enciendan los faros elementales. Usa la Psinergía para mover pilares, congelar charcos y abrir caminos. Reúne Djinn y cambia su distribución para modificar las clases de tu grupo e invocar criaturas en combate."
+    }
+  },
   "Castlevania - Aria of Sorrow": {
     "author": "RetroArch",
     "description": {
