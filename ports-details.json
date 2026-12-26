@@ -1,4 +1,118 @@
 {
+  "Crash Bandicoot": {
+    "author": "RetroArch",
+    "description": {
+      "es": "El doctor Neo Cortex ha capturado a Tawna y quiere convertir a los animales de las islas Wumpa en su ejército. Ayuda a Crash a cruzar la selva, esquivar rocas gigantes y colarse en el castillo. Rompe las cajas de cada nivel para conseguir gemas y descubrir rutas secretas."
+    }
+  },
+  "Crash Bandicoot 2: Cortex Strikes Back": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Cortex asegura que necesita cristales para salvar el planeta. Mientras Coco intenta advertirle del peligro, Crash explora cinco salas de teletransporte. Deslízate bajo las trampas, cabalga sobre un oso polar y busca las entradas ocultas a los niveles secretos."
+    }
+  },
+  "Crash Bandicoot 3: Warped": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Uka Uka ha escapado y pretende apoderarse de los cristales antes de que Crash y Coco los encuentren. Viaja por distintas épocas, recorre la Gran Muralla a lomos de un tigre y sortea obstáculos en moto. Vuelve a cada nivel para ganar reliquias a contrarreloj."
+    }
+  },
+  "Crash Team Racing": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Nitros Oxide desafía a los corredores de la Tierra y amenaza con convertir el planeta en un estacionamiento. Elige piloto, encadena derrapes para acumular impulso y recoge fruta Wumpa para potenciar tus armas. Gana las llaves que abren el camino hacia Oxide."
+    }
+  },
+  "Crash Bash": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Aku Aku y Uka Uka reúnen a sus campeones para decidir quién domina las islas. Defiende tu portería, empuja a los rivales fuera del hielo y esquiva proyectiles en arenas de combate. Cada desafío de cristal cambia las reglas de un minijuego."
+    }
+  },
+  "Spyro the Dragon": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Gnasty Gnorc ha convertido a los dragones en estatuas de cristal y ha dado vida a las gemas del reino. Acompaña a Spyro y a la libélula Sparx en su rescate. Embiste a los enemigos con armadura, escupe fuego y planea hasta plataformas ocultas."
+    }
+  },
+  "Spyro 2: Gateway to Glimmer": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Un portal desvía las vacaciones de Spyro hacia Avalar, donde el hechicero Ripto ha tomado el poder. Ayuda a los habitantes de cada reino para obtener talismanes y orbes. Aprende a nadar, trepar y romper el suelo para alcanzar zonas antes inaccesibles."
+    }
+  },
+  "Spyro 3: Year of the Dragon": {
+    "author": "RetroArch",
+    "description": {
+      "es": "La Hechicera ha enviado a Bianca y a su ejército a robar los huevos de dragón. Sigue su rastro por los Reinos Olvidados y rescata a los aliados de Spyro. Salta con Sheila, vuela con el sargento Byrd y supera desafíos en patineta para recuperar los huevos."
+    }
+  },
+  "Dino Crisis": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Regina llega a una isla con la misión de localizar a un científico al que daban por muerto. En el centro de investigación la esperan dinosaurios sueltos y sistemas de seguridad averiados. Restablece la energía, descifra códigos y combina suministros para fabricar dardos tranquilizantes."
+    }
+  },
+  "Dino Crisis 2": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Una ciudad entera desaparece tras un experimento con la Tercera Energía. Alterna entre Regina y Dylan para encontrar a los supervivientes en una jungla prehistórica. Encadena ataques contra los dinosaurios para conseguir puntos y canjéalos por armas, mejoras y munición."
+    }
+  },
+  "Tony Hawk's Pro Skater 2": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Recorre parques de patinaje, escuelas y calles con Tony Hawk y otros profesionales. Combina saltos, deslizamientos y manuales en una sola cadena de trucos. Cumple objetivos a contrarreloj, encuentra las cintas ocultas y usa tus ganancias para mejorar al patinador."
+    }
+  },
+  "Tomb Raider": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Una empresaria contrata a Lara Croft para recuperar una pieza del Scion en Perú. La búsqueda la lleva a tumbas y ciudades perdidas donde cada salto exige calcular bien la distancia. Bucea por pasadizos, mueve bloques y activa mecanismos para sortear trampas antiguas."
+    }
+  },
+  "Spider-Man": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Un impostor roba un invento del doctor Octavius y la policía culpa a Spider-Man. Cruza los tejados de Nueva York sobre una extraña niebla, trepa por las paredes y usa las telarañas para inmovilizar enemigos mientras investigas quién está detrás del engaño."
+    }
+  },
+  "Digimon World": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Los Digimon de Isla File han perdido la memoria y abandonado la ciudad. Jijimon te pide que los convenzas de regresar. Alimenta, entrena y cuida a tu compañero para guiar su evolución. Cada nuevo habitante puede abrir una tienda o prestar un servicio a la comunidad."
+    }
+  },
+  "Bloody Roar 2": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Tras la caída de Tylon, los zoántropos se enfrentan a una nueva amenaza. Elige a un luchador y alterna entre su forma humana y su bestia interior. Administra la barra de transformación, encadena golpes y aprovecha las paredes de la arena para prolongar tus ataques."
+    }
+  },
+  "Mortal Kombat Trilogy": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Guerreros de distintos reinos se enfrentan en una reunión de los tres primeros torneos de Mortal Kombat. Elige entre combatientes de las entregas clásicas, combina ataques especiales y llena la barra de agresión para aumentar temporalmente tu velocidad y fuerza."
+    }
+  },
+  "Mega Man X4": {
+    "author": "RetroArch",
+    "description": {
+      "es": "El conflicto entre los Maverick Hunters y la Repliforce obliga a X y Zero a tomar caminos distintos. Dispara a distancia con X o acércate con el sable de Zero. Elige el orden de las misiones y usa las técnicas aprendidas de los jefes para vencer al siguiente rival."
+    }
+  },
+  "Rayman": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Mr. Dark ha robado el Gran Protón y los Electoons están atrapados en jaulas. Guía a Rayman por bosques, montañas y escenarios musicales. Aprende a lanzar el puño, balancearte de anillos y planear con el pelo para buscar las jaulas escondidas en cada nivel."
+    }
+  },
+  "Marvel vs. Capcom: Clash of Super Heroes": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Onslaught amenaza con destruir el mundo y los héroes de Marvel unen fuerzas con los luchadores de Capcom. Elige tu equipo, lanza a tus rivales por los aires y combina ataques especiales con la ayuda de un personaje de apoyo para abrirte paso hasta el combate final."
+    }
+  },
   "Dragon Ball - Advanced Adventure": {
     "author": "RetroArch",
     "description": {
@@ -1575,6 +1689,12 @@
     "author": "Johnfa",
     "description": {
       "es": "Juego de disparos en primera persona inspirado en la misión de James Bond. Cumple objetivos, explora instalaciones enemigas y usa armas y dispositivos para avanzar. Cada misión propone objetivos además de llegar al final; observar las cámaras, las alarmas y a los guardias ayuda a elegir una ruta."
+    }
+  },
+  "Gran Turismo": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Empieza con un presupuesto limitado, elige tu primer auto usado y supera las pruebas de licencia. Cada victoria te permite mejorar el motor, ajustar la suspensión o comprar otro vehículo. Aprende a frenar antes de cada curva para competir en campeonatos cada vez más exigentes."
     }
   },
   "Gran Turismo 2": {
