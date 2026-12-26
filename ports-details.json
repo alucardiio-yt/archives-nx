@@ -1,4 +1,10 @@
 {
+  "Kirby & the Amazing Mirror": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Un misterioso espadachín divide a Kirby en cuatro y el Espejo Dimensional queda hecho pedazos. Explora un laberinto de salas conectadas por espejos, copia habilidades de tus enemigos y llama a los otros Kirby con el celular para mover obstáculos y recuperar los ocho fragmentos."
+    }
+  },
   "Super Mario Bros. 3 - Super Mario Advance 4": {
     "author": "RetroArch",
     "description": {
