@@ -1,4 +1,124 @@
 {
+  "Sunset Riders": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Cuatro cazarrecompensas recorren el Viejo Oeste tras los forajidos más buscados. Deslízate bajo las balas, salta entre balcones y dispara a caballo para cobrar cada recompensa, a solas o con un compañero."
+    }
+  },
+  "Super Mario All-Stars + Super Mario World": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Reúne cinco aventuras de Mario, desde el primer viaje por el Reino Champiñón hasta los mundos secretos de Dinosaur Land. Prueba los desafiantes niveles de The Lost Levels, levanta enemigos en Subcon y vuela con la capa junto a Yoshi."
+    }
+  },
+  "Super Mario Kart": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Mario y sus amigos llevan la rivalidad de los circuitos a las arenas de batalla. Derrapa en las curvas, recoge monedas para ganar velocidad y guarda un caparazón para defender tus globos en partidas de dos jugadores."
+    }
+  },
+  "Goof Troop": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Goofy y Max llegan a una isla de piratas para rescatar a Pete y PJ. Empuja bloques, usa el gancho para cruzar precipicios y lanza barriles a los enemigos. En cooperativo, repartan las herramientas para resolver cada sala."
+    }
+  },
+  "Super Mario RPG - Legend of the Seven Stars": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Una espada gigantesca destroza la Vía Estelar y expulsa a Bowser de su castillo. Mario forma un grupo inesperado con Mallow, Geno, Peach y el propio Bowser para reunir siete estrellas. Sincroniza los botones con cada ataque para aumentar el daño."
+    }
+  },
+  "Zombies Ate My Neighbors": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Zeke y Julie salen a salvar al vecindario de una invasión de película. Recorre jardines, centros comerciales y castillos con una pistola de agua, latas de refresco y otros objetos improvisados para rescatar a los supervivientes."
+    }
+  },
+  "Donkey Kong Country 3 - Dixie Kong's Double Trouble!": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Donkey y Diddy han desaparecido en el Continente Norte. Dixie y Kiddy se lanzan a buscarlos entre aserraderos, cascadas y fábricas. Combina el giro de la coleta de Dixie con la fuerza de Kiddy para descubrir barriles de bonificación y caminos ocultos."
+    }
+  },
+  "Kirby Super Star": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Un reino sin comida, una carrera contra Dedede y un enorme tesoro subterráneo esperan a Kirby. Copia las habilidades de tus rivales o conviértelas en un ayudante que puede controlar un segundo jugador en las distintas aventuras."
+    }
+  },
+  "EarthBound": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Un meteorito cae cerca de la casa de Ness y trae noticias de un futuro devastado por Giygas. Viaja con Paula, Jeff y Poo en busca de ocho melodías, usa poderes psíquicos en combates por turnos y llama a casa cuando la nostalgia apriete."
+    }
+  },
+  "Mega Man X3": {
+    "author": "RetroArch",
+    "description": {
+      "es": "El Proyecto Doppler prometía una vida en paz para los Reploids hasta que una nueva rebelión sacude la ciudad. Alterna entre X y Zero, consigue módulos de armadura y aprovecha las armas de los jefes para abrir rutas ocultas."
+    }
+  },
+  "Star Fox": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Fox McCloud y su escuadrón despegan para detener a Andross en el sistema Lylat. Pilota el Arwing entre asteroides y fortalezas, gira para desviar disparos y elige una de tres rutas hacia Venom."
+    }
+  },
+  "Super Castlevania IV": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Drácula ha vuelto y Simon Belmont debe cruzar pantanos, cavernas y salones que giran sobre sí mismos para llegar a su castillo. Ataca en ocho direcciones con el látigo, cuélgate de anillas y reserva corazones para las armas secundarias."
+    }
+  },
+  "Contra III - The Alien Wars": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Una invasión alienígena ha dejado ciudades enteras en ruinas. Bill y Lance avanzan entre incendios, motos y enormes máquinas de guerra. Alterna dos armas, escala paredes y cambia de perspectiva en las misiones con vista aérea."
+    }
+  },
+  "Super Bomberman": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Bomberman debe detener a un científico que ha llenado de monstruos la ciudad. Abre caminos con explosiones en cadena y calcula bien tu ruta de escape. En las arenas multijugador, una sola bomba puede cambiar la partida."
+    }
+  },
+  "Street Fighter II Turbo": {
+    "author": "RetroArch",
+    "description": {
+      "es": "El torneo mundial vuelve a toda velocidad con los cuatro jefes disponibles como luchadores. Domina la distancia con los proyectiles de Ryu, busca una apertura con Chun-Li o reta a un amigo ajustando la velocidad de los combates."
+    }
+  },
+  "Teenage Mutant Ninja Turtles IV - Turtles in Time": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Krang roba la Estatua de la Libertad y Shredder lanza a las Tortugas Ninja a través del tiempo. Pelea desde la prehistoria hasta el futuro, arroja soldados del Clan del Pie hacia la pantalla y combina fuerzas con un amigo."
+    }
+  },
+  "Aladdin": {
+    "author": "RetroArch",
+    "description": {
+      "es": "De los tejados de Agrabah a la Cueva de las Maravillas, Aladdin se abre paso para frustrar los planes de Jafar. Rebota sobre los guardias, usa manzanas para aturdirlos y planea con una tela sobre los abismos."
+    }
+  },
+  "Secret of Mana": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Al sacar una espada de una roca, un joven rompe la protección de su aldea. Junto a una muchacha y un duende, viaja en busca de los palacios de Mana. Alterna armas en tiempo real y usa el menú de anillos para lanzar hechizos sin perder de vista la batalla."
+    }
+  },
+  "Mega Man X2": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Los X-Hunters guardan las piezas de Zero y retan a X a recuperarlas. Persíguelos por los escenarios antes de que escapen, domina el impulso aéreo y busca las cápsulas de mejora para cambiar el destino de tu compañero."
+    }
+  },
+  "Ultimate Mortal Kombat 3": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Shao Kahn ha invadido la Tierra y los guerreros supervivientes se enfrentan por su destino. Encadena golpes, usa la carrera para acortar distancias y descubre los movimientos especiales y remates de un elenco ampliado de luchadores."
+    }
+  },
   "Crash Bandicoot": {
     "author": "RetroArch",
     "description": {
