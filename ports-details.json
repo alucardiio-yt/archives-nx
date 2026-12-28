@@ -1,4 +1,10 @@
 {
+  "Mafia 2": {
+    "author": "recomp-nx",
+    "description": {
+      "es": "Requiere OVERCLOCK. Evade la policía cubriendo techo con objetos para pasar desapercibido. Roba coches de dos formas: violenta con ganzúas que son más rápidas pero más llamativas, o pasiva con llantas que son más lentes pero sin pagar reparación. Modifica vehículos con llantas, pintura y matrícula para mejorar su aspecto."
+    }
+  },
   "Left 4 Dead 2": {
     "author": "Unknown",
     "description": {
