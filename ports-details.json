@@ -1,4 +1,10 @@
 {
+  "Left 4 Dead 2": {
+    "author": "Unknown",
+    "description": {
+      "es": "Puede requerir OVERCLOCK ligero. Juega contra otros o solo para practicar en el modo Single player. En el Cooperative, colabora con otros para sobrevivir. En Versus, lucha contra infectados. En Survival, busca sobrevivir lo más tiempo posible. También hay el modo Búsqueda, donde los supervivientes buscan gasolina y los infectados intentan evitar que se la obtengan."
+    }
+  },
   "The Last of Us Remastered": {
     "author": "LoLrD",
     "description": {
