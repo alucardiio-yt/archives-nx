@@ -2,7 +2,7 @@
   "The Last of Us Remastered": {
     "author": "LoLrD",
     "description": {
-      "es": "Requiere OVERCLOCK. Joel se desvanece en un mundo de peligro donde las criaturas caníbales amenazan la vida de todos. PARA CREAR el ACCESO DIRECTO debes hacerlo con Sphaira, luego buscas el juego, presiona el boton x, luego Install Forwarder, en las opciones selecciona en Address Space: 39 bit y en CPU Cores: 4"
+      "es": "Requiere OVERCLOCK. Incluye su propio NSP para que el juego pueda ejecutarse correctamente. Si ya lo habias descargado y da error al ejecutarlo, pula el botón X donde dice (Acceso HOME) y te instalará el NSP correcto para que se pueda ejecutar. Si es la primera vez que lo descargas solo continua con la descarga hasta que se te pida que instales el acceso directo especial."
     }
   },
   "Sunset Riders": {
