@@ -363,19 +363,22 @@
     "author": "RetroArch",
     "description": {
       "es": "Una invasión de Blue Moon pone en alerta al ejército de Orange Star. Dirige tropas terrestres, aéreas y navales en batallas por turnos. Captura ciudades para financiar refuerzos, usa el terreno para proteger a tus unidades y elige cuándo activar el poder de cada comandante."
-    }
+    },
+    "gallery": "c0bf1801d6a642c1c76496c8-3"
   },
   "Golden Sun": {
     "author": "RetroArch",
     "description": {
       "es": "Después del asalto al Templo Sonne, Hans y Garet deben impedir que se enciendan los faros elementales. Usa la Psinergía para mover pilares, congelar charcos y abrir caminos. Reúne Djinn y cambia su distribución para modificar las clases de tu grupo e invocar criaturas en combate."
-    }
+    },
+    "gallery": "03bbfdb0376cb191ff242e1b-3"
   },
   "Castlevania - Aria of Sorrow": {
     "author": "RetroArch",
     "description": {
       "es": "Durante un eclipse solar, Soma Cruz y su amiga Mina aparecen en el castillo de Drácula. Soma descubre que puede absorber las almas de los monstruos. Combina sus poderes con distintas armas, cruza pasadizos antes inaccesibles y descubre por qué el castillo lo ha llamado."
-    }
+    },
+    "gallery": "4151653ee01ba34046cf7848-3"
   },
   "Donkey Kong Country GBA": {
     "author": "RetroArch",
@@ -387,25 +390,29 @@
     "author": "RetroArch",
     "description": {
       "es": "El doctor Eggman ha capturado a los amigos de Sonic. Corre por rampas y rieles, encadena acrobacias en el aire y mantén la velocidad para entrar en modo impulso. Reúne los siete anillos especiales de cada fase para acceder a los desafíos de las Esmeraldas del Caos."
-    }
+    },
+    "gallery": "3692acb0bfc19f56dd3c83ae-3"
   },
   "Wario Land 4": {
     "author": "RetroArch",
     "description": {
       "es": "Un tesoro oculto en una pirámide atrae a Wario hasta una serie de pasadizos llenos de trampas. Aprovecha sus extrañas transformaciones para atravesar muros y alcanzar las joyas. Al pisar el interruptor de la rana, corre de vuelta al portal antes de que se agote el tiempo."
-    }
+    },
+    "gallery": "cbae5a801445c414a9a2fd08-3"
   },
   "Kirby - Nightmare in Dream Land": {
     "author": "RetroArch",
     "description": {
       "es": "Los habitantes de Dream Land han dejado de soñar. El rey Dedede dividió la Varita Estelar y repartió sus piezas entre sus aliados. Aspira enemigos para copiar sus poderes, flota sobre los abismos y descubre interruptores ocultos mientras reúnes los fragmentos de la varita."
-    }
+    },
+    "gallery": "dc93ee259d53e042520aaf73-3"
   },
   "Kirby & the Amazing Mirror": {
     "author": "RetroArch",
     "description": {
       "es": "Un misterioso espadachín divide a Kirby en cuatro y el Espejo Dimensional queda hecho pedazos. Explora un laberinto de salas conectadas por espejos, copia habilidades de tus enemigos y llama a los otros Kirby con el celular para mover obstáculos y recuperar los ocho fragmentos."
-    }
+    },
+    "gallery": "76000e99f1ec3d00c47e8844-3"
   },
   "Super Mario Bros. 3 - Super Mario Advance 4": {
     "author": "RetroArch",
@@ -429,13 +436,15 @@
     "author": "RetroArch",
     "description": {
       "es": "La bruja Cackletta ha robado la voz de la princesa Peach. Mario y Luigi parten al Reino Judía para recuperarla. Controla a cada hermano con un botón distinto, combina sus saltos para cruzar obstáculos y sincroniza los golpes en combates por turnos para lanzar ataques en pareja."
-    }
+    },
+    "gallery": "c9cf24b3d1b801747acd5903-3"
   },
   "Mario Kart - Super Circuit": {
     "author": "RetroArch",
     "description": {
       "es": "Elige entre ocho pilotos del Reino Champiñón y compite en circuitos que van de playas a castillos de lava. Derrapa en las curvas, recoge monedas para ganar velocidad y guarda un caparazón para protegerte en la última vuelta. Desbloquea las pistas clásicas de Super Mario Kart."
-    }
+    },
+    "gallery": "9ba3acfed926e5d67c6930b1-3"
   },
   "Pokémon Verde Hoja": {
     "author": "RetroArch",
@@ -459,13 +468,15 @@
     "author": "Yassinsolim",
     "description": {
       "es": "Puede requerir OVERCLOCK para mejorar estabilidad. Te sumerges en un futuro tecnológicamente avanzado donde los soldados usan trajes que les otorgan habilidades como supersalto y trepar paredes. El juego combina acción y estrategia en un mundo donde la tecnología redefine el combate. Con el equipo de Sledgehammer Games, se enfrenta a una amenaza que redefinirá las reglas del juego."
-    }
+    },
+    "gallery": "9cf5b693a27c2025af82f8ea-3"
   },
   "The Amazing Spider-Man": {
     "author": "DnD",
     "description": {
       "es": "En The Amazing Spider-Man, el jugador se desplaza por un mundo abierto donde debe enfrentar villanos y resolver casos mientras avanza en una trama que se desarrolla junto a la película. El juego ofrece un enfoque lineal con un apartamento como nivel principal, sin perder la narrativa de la saga."
-    }
+    },
+    "gallery": "38a8c022833319084a16eefb-3"
   },
   "Need for Speed Pro Street": {
     "author": "Wivi2013",
@@ -483,7 +494,8 @@
     "author": "ChanseyIsTheBest",
     "description": {
       "es": "Para abrir el menú de configuración, pulsa al mismo tiempo los botones L, R, A, B, Y, X. Desde este menú puedes cambiar la configuración gráfica, idioma, logros, etc, el jugador puede cambiar de vehículo para continuar las misiones, recargando el medidor de cambio con acciones como diapositivas o saltos en tráfico. El cambio es una característica inspirada en Google Earth."
-    }
+    },
+    "gallery": "fae537888d49e85015d75bc4-3"
   },
   "Metal Gear Solid V: The Phantom Pain": {
     "author": "Davidwstt",
