@@ -1,4 +1,10 @@
 {
+  "MVP Baseball 2005": {
+    "author": "xsaja",
+    "description": {
+      "es": "Juega con equipos de baloncesto y cuenta con jugadores reales de la Liga Nacional, excepto por algunos que están ausentes debido a acuerdos laborales. Manny Ramirez no aparece porque se retiró del acuerdo de la Asociación de Jugadores de la Liga Mexicana, mientras que otros jugadores están substituidos por figuras ficticias."
+    }
+  },
   "2014 FIFA World Cup Brazil": {
     "author": "xsaja",
     "description": {
