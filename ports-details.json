@@ -1,4 +1,40 @@
 {
+  "007: From Russia with Love": {
+    "author": "thcolin",
+    "description": {
+      "es": "Ponte en la piel de James Bond y viaja a Estambul para recuperar una máquina de cifrado. Infiltra bases enemigas, persigue a tus rivales en el Aston Martin y usa los inventos de Q para escapar de las emboscadas."
+    }
+  },
+  "Brazilian Drug Dealer 3": {
+    "author": "Bizzero",
+    "description": {
+      "es": "Recorre una versión surrealista de Brasil en este juego de disparos en primera persona. Busca armas y munición, esquiva los ataques de criaturas extrañas y descubre pasadizos entre escenarios llenos de humor absurdo."
+    }
+  },
+  "ICO": {
+    "author": "thcolin",
+    "description": {
+      "es": "Ico, un niño con cuernos encerrado en un castillo, encuentra a Yorda en una jaula. Tómala de la mano y busca una salida entre torres y puentes. Mueve bloques, activa mecanismos y protege a tu compañera de las sombras que intentan llevársela."
+    }
+  },
+  "Onimusha 3: Demon Siege": {
+    "author": "youla",
+    "description": {
+      "es": "Una grieta en el tiempo conecta el Japón de los samuráis con el París de 2004. Alterna entre Samanosuke y Jacques, domina sus armas y absorbe las almas de los demonios Genma. Lo que hagas en una época puede abrirte el camino en la otra."
+    }
+  },
+  "Splatterhouse": {
+    "author": "youla",
+    "description": {
+      "es": "Rick acepta el poder de una máscara para sobrevivir y rescatar a Jennifer de la mansión del doctor West. Ábrete paso entre monstruos, usa objetos del escenario como armas y desbloquea nuevos ataques mientras descubres los secretos de la mansión."
+    }
+  },
+  "Call of Duty: Black Ops II - Multi": {
+    "author": "HDErick, MestreTM, ToeKnee, Katsu, Valve",
+    "description": {
+      "es": "Elige entre Campaña, Multijugador y Zombis desde un solo acceso de HOME. Sigue a los Mason en dos épocas distintas y toma decisiones que cambian el rumbo de la historia, o enfréntate a oleadas de muertos vivientes y administra tus puntos para abrir rutas y conseguir armas."
+    }
+  },
   "PES 2018": {
     "author": "JohnJames",
     "description": {
