@@ -1005,13 +1005,15 @@
     "author": "Suitcase contributors",
     "description": {
       "es": "Comienza una nueva vida en un tranquilo pueblo habitado por simpáticos animales, donde podrás decorar tu casa, pescar, capturar insectos y relacionarte con tus vecinos. Personaliza tu personaje, participa en eventos de temporada y visita la ciudad para explorar tiendas, comprar ropa y disfrutar de diferentes actividades. Vive a tu propio ritmo en esta encantadora aventura de simulación social."
-    }
+    },
+    "gallery": "426c797cc5d9d4cad18ee0a5-3"
   },
   "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": {
     "author": "Mojso",
     "description": {
       "es": "Esto solo contiene la actualización de GTA V para Nintendo Switch. Si deseas el juego completo, lo encontrarás en mi canal de YouTube; pesa 50 GB."
-    }
+    },
+    "gallery": "e07d0b309c34830ee1393caa-3"
   },
   "Spider Man Edge of Time": {
     "author": "EOT NX contributors",
@@ -1209,7 +1211,8 @@
     "author": "Barely A Gamer",
     "description": {
       "es": "Menu de configuraciones de rePOP puedes cambiar el idioma a tu gusto. La historia sigue al Príncipe de Persia, quien libera accidentalmente las Arenas del Tiempo al abrir una reliquia mágica durante la invasión del palacio del Maharajá. Junto a Farah, deberá enfrentarse a criaturas corrompidas y encontrar la forma de revertir el desastre. Usa la daga para controlar el tiempo, resuelve acertijos en esta aventura de acción y plataformas."
-    }
+    },
+    "gallery": "bb49c8a808629236ee0d3de8-3"
   },
   "Sly Cooper Collection": {
     "author": "FridiNaTor1",
@@ -1635,7 +1638,8 @@
     "author": "dampestwriter",
     "description": {
       "es": "No requiere OVERCLOCK. Para cambiar el idioma del juego entra en las configuraciones del mismo juego. Plataformas 3D con un enfoque más free-roam que los anteriores. La mecánica central es controlar a Crash y Cortex en tándem (lanzar a Cortex como proyectil o martillo). Incluye fases de Doc Amok (estilo Lemmings), RollerBrawl (estilo Super Monkey Ball) y secciones con Nina Cortex."
-    }
+    },
+    "gallery": "2afc2c56dff3fb19639a0ff4-3"
   },
   "Final Fantasy XIII": {
     "author": "recomp-nx",
@@ -1755,7 +1759,8 @@
     "author": "Lemasterxar5",
     "description": {
       "es": "(Actualización v0.5.0 18-12-26). No requiere OVERCLOCK. Para abrir el menú de configuración y cambiar el IDIOMA, presiona el botón - y el botón + al mismo tiempo de tus joycons. Muevete hasta la ultima opción del menú hasta donde veas el idioma y cambiarlo a tu gusto, guardas los cambios y despuès reinicias el juego."
-    }
+    },
+    "gallery": "8bf2ff6cb7ff1296db6f402b-3"
   },
   "Angry Birds 1": {
     "author": "NaGaa95",
@@ -1989,7 +1994,8 @@
     "author": "Gerisson1996",
     "description": {
       "es": "(Actualización v1.4.0 06-12-26) Funciona sin OVERCLOCK pero si quieres 60 FPS, habilita OVERCLOCK. En el menú de configuraciones puedes modificar varias opciones de video para mejor estabilidad, logros, trucos y muchas opciones. El juego viene en español. Reúne las dos primeras aventuras de Kratos. Combina combates contra criaturas mitológicas, puzles y plataformas en su enfrentamiento con los dioses griegos."
-    }
+    },
+    "gallery": "94297d7c17aef5fb0537dbfd-3"
   },
   "GoldenEye 007": {
     "author": "Johnfa",
@@ -2073,7 +2079,8 @@
     "author": "Baezahuertaelias",
     "description": {
       "es": "(Actualizado 26-11-26). Juego de sigilo y terror donde James Earl Cash debe sobrevivir a una serie de cacerías violentas. Esconde tus movimientos, estudia las patrullas y busca una salida de cada zona. Los enemigos patrullan rutas que conviene estudiar; el sonido, las sombras y los objetos improvisados forman parte del sigilo."
-    }
+    },
+    "gallery": "0f359f2ecb42cd0ff126759d-3"
   },
   "Mario Kart 64": {
     "author": "",
@@ -2109,25 +2116,29 @@
     "author": "RetroArch",
     "description": {
       "es": "Pulsa los botones - y + para cambiar ajustes del juego como Widescreen y demás. Aventura de acción y exploración en la que Samus investiga una estación espacial infectada. Obtén mejoras, abre nuevas rutas y evita a una amenaza que imita sus capacidades. La estación se divide en sectores que se abren progresivamente; el peligro del SA-X obliga a veces a esconderse en vez de combatir."
-    }
+    },
+    "gallery": "3b9e064132a5879901f8d723-3"
   },
   "Metroid Prime 2: Echoes": {
     "author": "FurryLilmanChild",
     "description": {
       "es": "(Actualizado v0.5.1 25-11-26). Para abrir el menú de configuración: pulsa - y +. Si quieres una mejor experiencia, habilita OVERCLOCK. Aventura en primera persona donde Samus explora el planeta Aether y sus dos realidades enfrentadas. Investiga ruinas, resuelve puzles y mejora tu equipo para llegar a nuevas zonas. Cruzar entre los mundos de luz y oscuridad modifica los caminos disponibles y obliga a administrar la energía en zonas peligrosas."
-    }
+    },
+    "gallery": "7565a7e45081a0cf545b76c4-3"
   },
   "Metroid: Samus Returns": {
     "author": "FurryLilmanChild",
     "description": {
       "es": "Para abrir el menú de configuración, mantén pulsado el botón -. Habilita OVERCLOCK para una mejor experiencia. Aventura de acción y exploración en el planeta SR388. Controla a Samus, busca a los Metroid y descubre rutas nuevas gracias a las mejoras de su traje. El contraataque cuerpo a cuerpo cambia algunos enfrentamientos, y las habilidades Aeion ayudan a buscar secretos o superar enemigos."
-    }
+    },
+    "gallery": "cb78f7a5f464ba235d3554f0-3"
   },
   "Metroid: Zero Mission": {
     "author": "RetroArch",
     "description": {
       "es": "Pulsa los botones - y + para cambiar ajustes del juego como Widescreen y demás. Nueva versión de la primera misión de Samus en Zebes. Explora un mapa interconectado, consigue habilidades y enfréntate a los piratas espaciales y a Mother Brain. Las mejoras de movilidad y armamento transforman el mapa; revisar salas anteriores suele revelar depósitos y rutas opcionales."
-    }
+    },
+    "gallery": "9808466f89f0b9b79a990825-3"
   },
   "Midnight Club 3: DUB EDITION": {
     "author": "Laureladastra",
@@ -2385,7 +2396,8 @@
     "author": "tbittech",
     "description": {
       "es": "Juego de lucha por equipos que reúne personajes de The King of Fighters. Forma un trío, domina sus movimientos y vence al equipo contrario en combates sucesivos. El orden de los tres luchadores afecta cada ronda, y los movimientos especiales recompensan el dominio del ritmo y la defensa."
-    }
+    },
+    "gallery": "a1aa33351cb7d523492b094c-3"
   },
   "The Simpsons: Hit And Run": {
     "author": "R-drg",
