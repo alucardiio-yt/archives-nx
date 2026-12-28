@@ -1026,19 +1026,22 @@
     "author": "Traumzip",
     "description": {
       "es": "(Actualización v0.1.7 27-12-26), Incluye UPDATE 3.2.0 + DLC. Puede requerir OVERCLOCK para mejorar estabilidad. También desde la aplicación Ounce2NX ubicada en tus apps homebrew puedes ajustar los graficos, resolución y demás temas de video. Para este juego recomiendo Render a 768x432 o menos. En la nueva UPDATE 0.1.7 abre Ounce2nx en hbmenu, ve a -> System -> Check cache -> Empty cache -> reboot)."
-    }
+    },
+    "gallery": "a428459b23ee2c87a7216a13-3"
   },
   "Grand Theft Auto V": {
     "author": "",
     "description": {
       "es": "Puedes ajustar los gráficos en las configuraciones del propio juego para una experiencia más fluida, recomiendo activar OVERCLOCK para 30FPS estables. Esta es la versión de XBOX 360. Para cambiar la asignación de botones, busca en la carpeta de gtav-nx ubicada en switch, un Archivo llamado .toml, dentro esta una linea llamada input_xbox_layout = false, donde dice false debes ponerla en true y listo"
-    }
+    },
+    "gallery": "7508fdab2d8bded2e78ddb80-3"
   },
   "God of War 3": {
     "author": "devkakau - Traducción Grupo Nintendo Switch Scene",
     "description": {
       "es": "Créditos de la traducción del Launcher a Nintendo Switch Scene. Al abrir el launcher es recomendable activar la opción Y para cargar los shaders, este proceso demora muchísimo pero mejorará los tiempos de carga y estabilidad en el juego. Requiere OVERCLOCK. "
-    }
+    },
+    "gallery": "a72c99dd9142a4731c37d395-3"
   },
   "Resident Evil The Mercenaries 3D": {
     "author": "Unknown",
@@ -1289,19 +1292,22 @@
     "author": "GORILLADEV",
     "description": {
       "es": "La historia sigue a los Warriors, una pandilla de Coney Island acusada injustamente del asesinato de Cyrus durante una reunión de bandas en Nueva York. Tras quedar atrapados en territorio enemigo, deberán atravesar la ciudad para regresar a casa mientras se enfrentan a pandillas rivales y evaden a la policía. Combina peleas callejeras, sigilo y misiones basadas en la película de culto de 1979."
-    }
+    },
+    "gallery": "3e7ee52c7a1c27eea77d1003-3"
   },
   "Mario Tennis Fever": {
     "author": "",
     "description": {
       "es": "Puede requerir ligero OVERCLOCK en zonas demandantes, al iniciar por primera vez puede tardar en ejecutarse, paciencia.. Disfruta de emocionantes partidos de tenis junto a Mario y sus amigos, utilizando golpes especiales y raquetas Fever con habilidades únicas. Elige entre una amplia variedad de personajes, domina nuevas técnicas, supera los desafíos del modo aventura, compite en partidos individuales o dobles."
-    }
+    },
+    "gallery": "8e1d128ee84263de514fbda9-3"
   },
   "Pokemon Pokopia": {
     "author": "",
     "description": {
       "es": "Puede requerir ligero OVERCLOCK en zonas demandantes. Ponte en la piel de un Ditto que ha adoptado forma humana y emprende la misión de reconstruir un mundo abandonado. Aprende habilidades de otros Pokémon, recolecta materiales, cultiva plantas, construye refugios y transforma tu entorno para atraer nuevos habitantes. Una aventura que combina exploración, creación simulación del universo Pokémon."
-    }
+    },
+    "gallery": "6099df026f47e2c9fc7ad05b-3"
   },
   "Mario Kart Wii + Retrorewind": {
     "author": "Kawaiibunga",
