@@ -1,4 +1,16 @@
 {
+  "The Amazing Spider-Man 2": {
+    "author": "DnD",
+    "description": {
+      "es": "Mientras investiga la muerte de su tío Ben, Peter Parker sigue la pista de un asesino en Manhattan. Balancéate entre los edificios, usa el sentido arácnido para anticipar ataques y combina telarañas y golpes para desarmar a tus rivales. Tus decisiones al responder a los delitos cambian la opinión que tiene la ciudad de Spider-Man."
+    }
+  },
+  "Spider-Man: Web of Shadows": {
+    "author": "Zumoly",
+    "description": {
+      "es": "Una invasión de simbiontes transforma Nueva York y Spider-Man debe decidir en quién confiar. Alterna entre la agilidad del traje rojo y la fuerza del traje negro para combatir en las calles, en las paredes y en el aire. Tus alianzas con héroes y villanos influyen en el destino de la ciudad."
+    }
+  },
   "007: From Russia with Love": {
     "author": "thcolin",
     "description": {
