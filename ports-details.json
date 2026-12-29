@@ -1,4 +1,60 @@
 {
+  "Metroid Prime: Trilogy": {
+    "author": "",
+    "description": {
+      "es": "Acompaña a Samus Aran en sus tres misiones contra la amenaza del Phazon. Explora las ruinas de Tallon IV, alterna entre las dos dimensiones de Éter y recorre distintos planetas para detener a Samus Oscura. Escanea el entorno y combina los visores, la Morfosfera y las mejoras del traje para abrir nuevas rutas."
+    },
+    "gallery": "3afb07645f512e92744f53cb-3"
+  },
+  "Fruit Slot Remastered": {
+    "author": "Bonano",
+    "description": {
+      "es": "Elige tus símbolos, reparte las fichas virtuales y pon en marcha la máquina de frutas. Sigue las luces del tablero y decide si guardas los puntos de la ronda o pruebas suerte con el minijuego de mayor o menor."
+    },
+    "gallery": "38042dbbe2931a1c55c7df53-1"
+  },
+  "K-Race 2001 Remaster": {
+    "author": "Bonano",
+    "description": {
+      "es": "Estudia las cuotas de los caballos y elige tus favoritos antes de que se abran las puertas. Distribuye tus fichas virtuales entre las combinaciones del tablero y sigue la carrera hasta la meta."
+    },
+    "gallery": "58acd8e62ad900907f95ebf3-2"
+  },
+  "Prince of Persia: The Two Thrones": {
+    "author": "Barely A Gamer (port), based on reSOT and reWW by FulGerNet",
+    "description": {
+      "es": "El príncipe vuelve a Babilonia y encuentra su ciudad en llamas. Para rescatar a su pueblo tendrá que enfrentarse al Visir y a su propio lado oscuro. Corre por las paredes, encadena saltos y decide cuándo atacar en silencio o usar la cadena del Príncipe Oscuro."
+    },
+    "gallery": "9d28d899bdb3aa5efeacc006-3"
+  },
+  "Star Wars Rogue Squadron III: Rebel Strike": {
+    "author": "Red Three, RogueLeaderNX",
+    "description": {
+      "es": "Ponte a los mandos de las naves de la Alianza Rebelde y combate al Imperio en el espacio y en tierra. Alterna entre Luke Skywalker y Wedge Antilles, derriba cazas enemigos y pilota una moto deslizadora entre los árboles de Endor."
+    },
+    "gallery": "084a6b9e68bbf71e9ffd3891-3"
+  },
+  "Fight Night Round 3": {
+    "author": "xsaja",
+    "description": {
+      "es": "Sube al ring y construye tu carrera combate a combate. Estudia la guardia de tu rival, esquiva sus golpes y busca el momento justo para lanzar un contraataque. Administra tu resistencia para llegar con fuerzas a los últimos asaltos."
+    },
+    "gallery": "104475d28c3dff43546e2a98-3"
+  },
+  "Juiced 2: Hot Import Nights": {
+    "author": "EN07Z",
+    "description": {
+      "es": "Entra en el mundo de las carreras nocturnas y compite en circuitos urbanos. Ajusta tu auto para dominar las curvas, personaliza la carrocería y encadena derrapes para sumar puntos. Estudia a tus rivales antes de apostar por el resultado de cada carrera."
+    },
+    "gallery": "140fb1144a9b325f38f041f5-3"
+  },
+  "Paper Mario: Color Splash": {
+    "author": "BlackDes1/Color-Splash-NX",
+    "description": {
+      "es": "Algo está borrando los colores de Isla Prisma. Únete a Mario y a Baldo, un cubo de pintura parlanchín, para recuperar las estrellas de pintura. Usa el martillo para devolver el color a los escenarios, recorta el paisaje para abrir caminos y pinta cartas para luchar por turnos."
+    },
+    "gallery": "fc8e6dd5cf0da4fa8c378528-3"
+  },
   "Transformers: Revenge of the Fallen": {
     "author": "mzy1996",
     "description": {
