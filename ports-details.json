@@ -1,4 +1,40 @@
 {
+  "Animal Crossing: New Leaf - FallenLeaf": {
+    "author": "defaultdotcfg",
+    "description": {
+      "es": "Llegas a un pueblo donde los vecinos te reciben como su nuevo alcalde. Decide qué obras construir, decora tu casa y haz amistad con los habitantes. Pesca, atrapa insectos y busca fósiles para el museo mientras las estaciones cambian a tu alrededor."
+    }
+  },
+  "Majesty HD": {
+    "author": "",
+    "description": {
+      "es": "Gobierna un reino de fantasía en el que los héroes toman sus propias decisiones. Construye gremios y mercados, recauda impuestos y ofrece recompensas para que los aventureros exploren territorios peligrosos y defiendan tus tierras de los monstruos."
+    }
+  },
+  "Recca NX - Summer Carnival ’92": {
+    "author": "Recca NX kit",
+    "description": {
+      "es": "Pilota una nave a toda velocidad entre oleadas de enemigos y enormes jefes. Combina armas frontales y satélites de apoyo, esquiva las ráfagas y deja de disparar para cargar una bomba que puede abrirte paso entre los proyectiles."
+    }
+  },
+  "RollerCoaster Tycoon": {
+    "author": "rct1-sw",
+    "description": {
+      "es": "Convierte un terreno vacío en un parque de atracciones. Diseña montañas rusas curva a curva, contrata personal y ajusta los precios. Observa qué piensan los visitantes para reducir las filas, mejorar los servicios y cumplir los objetivos de cada escenario."
+    }
+  },
+  "Roblox": {
+    "author": "Cristian",
+    "description": {
+      "es": "Explora experiencias creadas por la comunidad de Roblox, desde circuitos de obstáculos hasta mundos de aventura. Este port utiliza Spiked, un cliente no oficial para Switch. Requiere conexión a internet. La compatibilidad y el idioma pueden variar según la experiencia."
+    }
+  },
+  "Forza Horizon 2 - Recompiled": {
+    "author": "FH2 Recompiled contributors",
+    "description": {
+      "es": "Recorre el sur de Europa al volante de tu auto favorito y participa en el festival Horizon. Compite en campeonatos, atraviesa viñedos para tomar atajos y encadena derrapes y saltos para ganar puntos de habilidad mientras amplías tu colección de vehículos."
+    }
+  },
   "The Amazing Spider-Man 2": {
     "author": "DnD",
     "description": {
