@@ -1,4 +1,88 @@
 {
+  "Naughty Bear": {
+    "author": "Artificial Mind & Movement - port by HolyJoey",
+    "description": {
+      "es": "A Naughty Bear lo dejaron fuera de la fiesta. Recorre la isla, prepara trampas y asusta a los demás osos sin que te descubran. Combina tus travesuras para conseguir más puntos."
+    },
+    "gallery": "7cfac9235b209d6b1c6427bf-3"
+  },
+  "Tony Hawk's Underground": {
+    "author": "THUG-Switch",
+    "description": {
+      "es": "Sal de las calles de Nueva Jersey y hazte un lugar en el skate profesional. Crea a tu patinador, baja de la tabla para llegar a nuevas zonas y encadena trucos frente a la cámara."
+    },
+    "gallery": "fd648201e3872e155c73c31a-3"
+  },
+  "New Poké Pinball Ruby and Sapphire": {
+    "author": "ZallaxDev",
+    "description": {
+      "es": "Lanza la Poké Ball y usa las paletas para atrapar y evolucionar Pokémon. Descubre nuevas zonas y completa rondas de bonificación mientras llenas la Pokédex."
+    },
+    "gallery": "352811d61dc023598e13560f-3"
+  },
+  "Five Nights at Candy's 3": {
+    "author": "fnac3-recomp",
+    "description": {
+      "es": "Acompaña a Mary durante cinco noches de pesadillas. Escucha los ruidos del dormitorio, mira debajo de la cama y usa la linterna para mantener a raya a las criaturas."
+    },
+    "gallery": "6a86bb877daf86d20934d7e8-3"
+  },
+  "Kamen Rider Ryuki": {
+    "author": "Javscode",
+    "description": {
+      "es": "Entra en el Mundo Espejo y enfrenta a los demás Riders en combates uno contra uno. Elige a tu guerrero y usa las cartas Advent para invocar armas y desatar ataques especiales."
+    },
+    "gallery": "b556f0ba82087a577a181ac1-3"
+  },
+  "Enslaved: Odyssey to the West": {
+    "author": "BlackDes1",
+    "description": {
+      "es": "Monkey y Trip escapan de una nave de esclavos y emprenden un viaje por las ruinas de una civilización. Trepa entre edificios, combate a los robots con tu bastón y aprovecha el ingenio de Trip para abrirte paso."
+    },
+    "gallery": "e0688823851a3587f7358f0c-3"
+  },
+  "Zombie Shooter": {
+    "author": "Port by Bonano",
+    "description": {
+      "es": "Una plaga ha convertido un centro de investigación en una trampa mortal. Ábrete paso entre hordas de zombis, rescata a los supervivientes y mejora tu arsenal con el dinero que encuentres."
+    },
+    "gallery": "d2679d253cc7292c219b5657-3"
+  },
+  "Bakugan: Defenders of the Core": {
+    "author": "notrealryan",
+    "description": {
+      "es": "Los Vexos amenazan las ciudades del mundo. Infíltrate en sus bases, libera a tus aliados y toma el control de tus Bakugan en batallas gigantescas en tiempo real."
+    },
+    "gallery": "7a8f1c650c267e7de67edf02-3"
+  },
+  "Pukey Goddess Shot Trick": {
+    "author": "port",
+    "description": {
+      "es": "Siéntate a la mesa y pon a prueba tu suerte en un duelo de cartas y bebidas. Observa a tu rival y decide cuándo arriesgarte para ganar la partida."
+    },
+    "gallery": "acea7609e37082ec227896b7-3"
+  },
+  "Metal Gear Solid V: Ground Zeroes": {
+    "author": "mgsgz-nx (renut_nx_ultimate_base)",
+    "description": {
+      "es": "Infíltrate con Snake en el campamento Omega para rescatar a Chico y Paz. Marca las patrullas con los binoculares, busca rutas entre los reflectores y coordina la extracción en helicóptero."
+    },
+    "gallery": "137558c8fb89960869b4f5e7-3"
+  },
+  "True Crime: New York City": {
+    "author": "homebrew",
+    "description": {
+      "es": "Recorre Manhattan como Marcus Reed, un policía que investiga la muerte de su mentor. Interroga sospechosos, persigue criminales y decide hasta dónde llegarás para descubrir la verdad."
+    },
+    "gallery": "0ccd9fff314825308cd2513c-3"
+  },
+  "Need for Speed: Underground": {
+    "author": "nfsu_switch contributors",
+    "description": {
+      "es": "Gánate un lugar en las carreras nocturnas de Olympic City. Personaliza tu auto, ajusta su rendimiento y domina los derrapes y las carreras de aceleración para vencer a los mejores pilotos."
+    },
+    "gallery": "713ee27fbac85a8489b65840-3"
+  },
   "WWE SmackDown vs. Raw 2007": {
     "author": "Seaman",
     "description": {
