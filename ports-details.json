@@ -1254,7 +1254,7 @@
   "Donkey Kong Bananza": {
     "author": "Traumzip",
     "description": {
-      "es": "(Actualización v0.1.7 27-12-26), Incluye UPDATE 3.2.0 + DLC. Puede requerir OVERCLOCK para mejorar estabilidad. También desde la aplicación Ounce2NX ubicada en tus apps homebrew puedes ajustar los graficos, resolución y demás temas de video. Para este juego recomiendo Render a 768x432 o menos. En la nueva UPDATE 0.1.7 abre Ounce2nx en hbmenu, ve a -> System -> Check cache -> Empty cache -> reboot)."
+      "es": "Si al abrir Bananza aparece Ounce2NX 0.1.5 y un error en la línea 282 de game.ini, abre la ficha del juego en AIO MOD, pulsa X (Acceso HOME) y reinstala el NSP. Luego abre el juego desde HOME. Incluye Ounce2NX 0.1.7, actualización 3.2.0 y DLC. En Ounce2NX se recomienda render a 768x432 o menos. Puede requerir overclock. Para vaciar la caché desde hbmenu: System → Check cache → Empty cache → reboot."
     },
     "gallery": "a428459b23ee2c87a7216a13-3"
   },
