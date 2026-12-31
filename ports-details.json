@@ -1343,9 +1343,9 @@
     "gallery": "a428459b23ee2c87a7216a13-3"
   },
   "Grand Theft Auto V": {
-    "author": "",
+    "author": "LoLrD",
     "description": {
-      "es": "(Actualización v0.4.0 30-12-26) Se actualizaron el ejecutable y los shaders. Si tienes la v0.2.0 instalada desde AIO MOD, puedes descargar solo el parche. Versión de Xbox 360. Puedes ajustar los gráficos en el juego. Recomiendo activar OVERCLOCK para 30 FPS estables. Para cambiar los botones, abre el archivo .toml en switch/gtav-nx y cambia input_xbox_layout = false por input_xbox_layout = true."
+      "es": "(Actualización v0.4.0 30-12-26) INCLUYE ONLINE + DLC (Sólo amigos invitaods a tu sesión).  Se actualizaron el ejecutable y los shaders. Si tienes la v0.2.0 instalada desde AIO MOD, puedes descargar solo el parche. Versión de Xbox 360. Puedes ajustar los gráficos en el juego. Recomiendo activar OVERCLOCK para 30 FPS estables. Para cambiar los botones desde el menú de configuraciones del propio juego."
     },
     "gallery": "7508fdab2d8bded2e78ddb80-3"
   },
