@@ -1345,7 +1345,7 @@
   "Donkey Kong Bananza": {
     "author": "Traumzip",
     "description": {
-      "es": "Si Ounce2NX 0.1.5 da error en la línea 282 de game.ini, borra primero el acceso directo anterior de Bananza desde HOME. Así AIO MOD podrá instalar el nuevo. Abre su ficha en AIO MOD, pulsa X (Acceso HOME), instala el NSP y abre el juego desde HOME. Incluye Ounce2NX 0.1.7, act. 3.2.0 y DLC. Render recomendado: 768x432 o menos. Puede requerir overclock. Caché: System → Check cache → Empty cache → reboot."
+      "es": "Si Ounce2NX 0.1.5 da error en la línea 282 de game.ini, borra primero el acceso directo anterior de Bananza desde HOME. Así AIO MOD podrá instalar el nuevo. Abre su ficha en AIO MOD, pulsa X (Acceso HOME), instala el NSP y abre el juego desde HOME. (Actualización v0.1.8 30-12-26) 3.2.0 y DLC. Render recomendado: 768x432 o menos. Puede requerir overclock. Caché: System → Check cache → Empty cache → reboot."
     },
     "gallery": "a428459b23ee2c87a7216a13-3"
   },
