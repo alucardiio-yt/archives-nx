@@ -1,4 +1,32 @@
 {
+  "The Lost Vikings": {
+    "author": "Dias",
+    "description": {
+      "es": "Erik, Baleog y Olaf han sido secuestrados por el alienígena Tomator. Alterna entre los tres vikingos y combina el salto de Erik, las armas de Baleog y el escudo de Olaf para resolver acertijos y volver a casa."
+    },
+    "gallery": "8a36efda17bd032e8d6d304e-3"
+  },
+  "Spoiler Alert": {
+    "author": "Port by Bonano",
+    "description": {
+      "es": "La princesa ya está a salvo y el jefe final ha caído. Ahora recorre la aventura al revés, devuelve las monedas y revive a los enemigos que derrotaste para evitar paradojas temporales."
+    },
+    "gallery": "aceb17eb8094ef74c3491d24-3"
+  },
+  "Megabonk": {
+    "author": "Bánh Mì",
+    "description": {
+      "es": "Sobrevive a oleadas de monstruos en escenarios que cambian en cada partida. Combina armas, objetos y habilidades para crear un personaje capaz de arrasar con cientos de enemigos antes de que se agote el tiempo."
+    },
+    "gallery": "9b98a107657aa4cfefc1a8d7-3"
+  },
+  "FIFA 16": {
+    "author": "Spawnn-7",
+    "description": {
+      "es": "Dirige a tu equipo en el modo Carrera o salta al campo en un partido rápido. Combina pases, amagos y disparos colocados para superar a la defensa. También puedes disputar torneos con selecciones femeninas."
+    },
+    "gallery": "969f6f8e72f3b4a73a00251e-3"
+  },
   "The Legend of Zelda: Ocarina of Time Remake": {
     "author": "Ounce2NX",
     "description": {
