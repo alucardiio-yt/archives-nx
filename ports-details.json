@@ -1,4 +1,11 @@
 {
+  "The Legend of Zelda: Ocarina of Time Remake": {
+    "author": "Ounce2NX",
+    "description": {
+      "es": "Viaja con Link a través del tiempo para salvar Hyrule de Ganondorf. Explora mazmorras, resuelve acertijos y aprende melodías con la Ocarina del Tiempo.\n\nRequiere overclock. Para abrir el menú de configuración, presiona al mismo tiempo los botones − y + de los Joy-Con."
+    },
+    "gallery": "709ddbe9fda36b9ff6bbb3b5-3"
+  },
   "Naughty Bear": {
     "author": "Artificial Mind & Movement - port by HolyJoey",
     "description": {
